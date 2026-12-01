@@ -1,6 +1,6 @@
 # my-claude-skills
 
-내가 쓰는 Claude Code 스킬 8개와 한국어 사용 안내 스킬을 한 곳에 모아 둔 저장소입니다.
+내가 쓰는 Claude Code 스킬 8개와 직접 만든 스킬 2개(한국어 사용 안내, 손보 협업 스타트업 발굴)를 한 곳에 모아 둔 저장소입니다.
 노트북과 클라우드 세션(claude.ai/code) 어디서든 같은 스킬을 설치할 수 있습니다.
 
 ## 포함된 스킬
@@ -16,15 +16,16 @@
 | hallmark | 실제 웹사이트, 새 페이지 구현 ("AI가 만든 티 안 나는" 디자인) |
 | emil-design-eng | 인터랙션, 애니메이션 등 UI 완성도 다듬기 |
 | my-skills-guide | 위 스킬들의 한국어 사용 안내 ("스킬 사용법 알려줘"라고 물으면 실행) |
+| kr-insurance-startup-scout | 한국 손해보험사와 협업할 스타트업 발굴·평가 보고서 ("보상 쪽 협업할 스타트업 찾아줘") |
 
 외부 스킬의 출처와 라이선스는 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)에 있습니다. 모두 MIT 또는 Apache-2.0입니다.
-`my-skills-guide`는 이 저장소에서 직접 만든 스킬입니다. 스킬을 추가하거나 빼면 이 안내서도 함께 고쳐 주세요.
+`my-skills-guide`와 `kr-insurance-startup-scout`는 이 저장소에서 직접 만든 스킬입니다. 스킬을 추가하거나 빼면 이 안내서도 함께 고쳐 주세요.
 
 ## 폴더 구조
 
 ```
 my-claude-skills/
-├── skills/                 # 외부 스킬 8개(각각 SKILL.md + 원본 LICENSE) + my-skills-guide
+├── skills/                 # 외부 스킬 8개(각각 SKILL.md + 원본 LICENSE) + 직접 만든 스킬 2개
 ├── install.sh              # macOS / Linux / Git Bash용 설치 스크립트
 ├── install.ps1             # Windows PowerShell용 설치 스크립트
 ├── cloud-setup.sh          # 클라우드 환경 Setup script에 붙여넣을 내용

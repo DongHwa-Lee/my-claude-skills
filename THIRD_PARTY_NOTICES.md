@@ -1,6 +1,6 @@
 # Third-party notices
 
-Every skill in `skills/` except `my-skills-guide` (written for this repository) is an unmodified copy of an open-source skill. Each folder keeps its original license file.
+Every skill in `skills/` except `my-skills-guide` and `kr-insurance-startup-scout` (written for this repository) is an unmodified copy of an open-source skill. Each folder keeps its original license file.
 Snapshot taken: 2026-12-01.
 
 | Skill | Upstream repository | Path in upstream | Commit | License |
