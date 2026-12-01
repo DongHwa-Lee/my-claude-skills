@@ -1,7 +1,7 @@
 #!/bin/bash
 # Paste this into: claude.ai cloud environment > Edit > Setup script
-# Replace YOUR_GITHUB_ID with your GitHub username. The repository must be PUBLIC.
-REPO="https://github.com/YOUR_GITHUB_ID/my-claude-skills"
+# The repository must stay PUBLIC (setup scripts cannot fetch private repositories).
+REPO="https://github.com/DongHwa-Lee/my-claude-skills"
 D=/tmp/my-claude-skills
 rm -rf "$D"
 if timeout 120 git clone -q --depth 1 "$REPO" "$D"; then

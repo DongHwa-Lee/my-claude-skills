@@ -39,14 +39,14 @@ my-claude-skills/
 
 **macOS / Linux**
 ```bash
-git clone https://github.com/YOUR_GITHUB_ID/my-claude-skills.git
+git clone https://github.com/DongHwa-Lee/my-claude-skills.git
 cd my-claude-skills
 bash install.sh
 ```
 
 **Windows (PowerShell)**
 ```powershell
-git clone https://github.com/YOUR_GITHUB_ID/my-claude-skills.git
+git clone https://github.com/DongHwa-Lee/my-claude-skills.git
 cd my-claude-skills
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
@@ -58,7 +58,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 ## 2. 클라우드 세션에 적용 (계정당 한 번)
 
 1. claude.ai/code에서 세션 제목 줄의 클라우드 환경 메뉴를 누르고 **Edit** → **Setup script**로 갑니다.
-2. `cloud-setup.sh` 내용을 붙여넣고, `YOUR_GITHUB_ID`를 내 GitHub 아이디로 바꿉니다.
+2. `cloud-setup.sh` 내용을 그대로 붙여넣습니다.
 3. 저장하면 다음 새 세션부터 자동으로 설치됩니다.
 
 클라우드 세션에는 Anthropic의 skill-creator가 기본으로 들어 있어서, `cloud-setup.sh`는 skill-creator를 건너뜁니다(`SKIP_SKILLS`).
